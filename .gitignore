@@ -1,0 +1,12 @@
+exports/
+*.stl
+*.3mf
+*.gcode
+*.step
+*.stp
+
+.venv/
+__pycache__/
+*.pyc
+
+.DS_Store

@@ -1,0 +1,36 @@
+"""Standard hardware dimensions (mm) — screws, standoffs, print-fit tolerances.
+
+Sourced from published ISO metric fastener standards. Heat-set insert
+dimensions vary by brand — verify against your actual inserts before
+finalizing a tight-tolerance hole.
+"""
+
+# --- FDM tolerance rules of thumb (Bambu A1, 0.4mm nozzle, PLA) ---
+# See printer/bambu_a1.md — update these as real prints confirm/refute them.
+NOZZLE_DIAMETER = 0.4
+MIN_WALL_THICKNESS = NOZZLE_DIAMETER * 2  # 0.8mm, ~2 perimeters
+
+CLEARANCE_LOOSE = 0.4  # easy slip fit, moving/removable parts
+CLEARANCE_STANDARD = 0.2  # default fit for screws/pins
+CLEARANCE_PRESS = 0.1  # press fit, light force to assemble
+
+# --- ISO metric screw clearance holes (medium/free fit) ---
+M2_CLEARANCE = 2.4
+M2_5_CLEARANCE = 2.9
+M3_CLEARANCE = 3.4
+M4_CLEARANCE = 4.5
+
+# --- ISO metric screw close-fit holes (tighter, self-tapping into plastic) ---
+M2_CLOSE = 2.2
+M2_5_CLOSE = 2.7
+M3_CLOSE = 3.2
+M4_CLOSE = 4.3
+
+# --- Common brass heat-set insert dims (generic FDM inserts — VERIFY against yours) ---
+M3_INSERT_OD = 4.0
+M3_INSERT_LENGTH = 5.7
+M3_INSERT_HOLE = 4.0  # pilot hole diameter to melt the insert into
+
+# --- Standoff outer diameters (common off-the-shelf sizes) ---
+M2_5_STANDOFF_OD = 5.0
+M3_STANDOFF_OD = 6.0
