@@ -1,18 +1,23 @@
 ---
 name: cad-design
-description: Design a 3D-printable part in build123d for the Bambu Lab A1, from a plain-language description through to an exported STL. Use whenever the user asks to design, model, mount, bracket, enclosure, or print a physical part in this project.
+description: Design a 3D-printable part in build123d for the Bambu Lab A1 or H2D, from a plain-language description through to an exported STL. Use whenever the user asks to design, model, mount, bracket, enclosure, or print a physical part in this project.
 ---
 
 # CAD design workflow
 
 This project designs parts in build123d (Python) and prints them on a
-Bambu Lab A1. Follow this workflow end to end for every new part or
+Bambu Lab A1 or H2D. Follow this workflow end to end for every new part or
 revision.
 
 ## 1. Intake
 
 Get a plain-language description of what's needed: what it's for, how it
 attaches to anything else, and roughly what size it is.
+
+Also establish which printer it's for: `printer/bambu_a1.md` or
+`printer/bambu_h2d.md`. If the user doesn't say, design to fit the A1
+(256mm cube, single nozzle) so it prints on either, and say so. Ask only if
+the part needs something just the H2D has. Record the printer in `notes.md`.
 
 ## 2. Clarify — never guess a dimension
 
@@ -22,7 +27,7 @@ wall thickness, tolerances, orientation), ask rather than assume. Check
 the value already exists there, use it and say so instead of asking.
 
 If a dimension truly can't be known up front (e.g. "however thick makes it
-strong enough"), pick a value from `printer/bambu_a1.md`'s rules of thumb
+strong enough"), pick a value from the rules of thumb in the printer's `printer/` file
 and record it as an assumption in `notes.md` rather than leaving it silent.
 
 ## 3. Decide where the code lives
@@ -93,9 +98,10 @@ shape is confirmed.
 
 ## 6. Manufacturability check
 
-Before treating the export as final, check the design against
-`printer/bambu_a1.md`:
+Before treating the export as final, check the design against the chosen
+printer's file in `printer/`:
 
+- Fits the build volume
 - Wall thickness ≥ `MIN_WALL_THICKNESS` (0.8mm) anywhere load-bearing
 - No unsupported overhangs beyond 45° from vertical (or flag that supports
   will be needed)

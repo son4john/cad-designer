@@ -1,6 +1,6 @@
 # cad_engineer
 
-Personal build123d design workflow for parts printed on a Bambu Lab A1.
+Personal build123d design workflow for parts printed on a Bambu Lab A1 or H2D.
 
 ## Setup
 
@@ -30,7 +30,8 @@ The F3D installer doesn't add itself to PATH; it lands in
   parts into the finished design and exports it; `notes.md` tracks
   assumptions, print settings, and fit issues found; `exports/` holds
   generated STL/STEP/PNG (gitignored — regenerate anytime).
-- `printer/bambu_a1.md` — printer specs and design tolerance rules of thumb.
+- `printer/` — specs and design tolerance rules of thumb for each printer:
+  `bambu_a1.md` and `bambu_h2d.md`.
 
 Scripts import across folders as regular Python modules (e.g.
 `from lib.dimensions_arduino import UNO_WIDTH`) — run them from the repo

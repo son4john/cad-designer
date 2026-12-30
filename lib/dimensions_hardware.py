@@ -5,8 +5,8 @@ dimensions vary by brand — verify against your actual inserts before
 finalizing a tight-tolerance hole.
 """
 
-# --- FDM tolerance rules of thumb (Bambu A1, 0.4mm nozzle, PLA) ---
-# See printer/bambu_a1.md — update these as real prints confirm/refute them.
+# --- FDM tolerance rules of thumb (0.4mm nozzle, PLA; A1 and H2D) ---
+# See printer/*.md — update these as real prints confirm/refute them.
 NOZZLE_DIAMETER = 0.4
 MIN_WALL_THICKNESS = NOZZLE_DIAMETER * 2  # 0.8mm, ~2 perimeters
 
