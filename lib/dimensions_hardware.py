@@ -34,3 +34,12 @@ M3_INSERT_HOLE = 4.0  # pilot hole diameter to melt the insert into
 # --- Standoff outer diameters (common off-the-shelf sizes) ---
 M2_5_STANDOFF_OD = 5.0
 M3_STANDOFF_OD = 6.0
+
+# --- Screw thread sizes: (nominal major diameter, pitch) in mm ---
+# ISO 261 coarse metric and ASME B1.1 unified; both use a 60 degree profile.
+MM_PER_INCH = 25.4
+THREAD_M4 = (4.0, 0.7)
+THREAD_M5 = (5.0, 0.8)
+THREAD_M6 = (6.0, 1.0)
+THREAD_10_24 = (0.190 * MM_PER_INCH, MM_PER_INCH / 24)
+THREAD_1_4_20 = (0.250 * MM_PER_INCH, MM_PER_INCH / 20)
