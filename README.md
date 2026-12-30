@@ -3,11 +3,22 @@
 Personal build123d design workflow for parts printed on a Bambu Lab A1.
 
 ## Setup
+
+macOS:
 ```
 python3.12 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 brew install f3d   # headless preview rendering
 ```
+
+Windows (PowerShell; tested with Python 3.14):
+```powershell
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+winget install --id f3d-app.f3d -e   # headless preview rendering
+```
+The F3D installer doesn't add itself to PATH; it lands in
+`C:\Program Files\F3D\bin`.
 
 ## Layout
 - `lib/` — shared dimension constants (e.g. Arduino board outlines, hardware

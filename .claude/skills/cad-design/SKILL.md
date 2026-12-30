@@ -64,7 +64,12 @@ Run scripts from the repo root with `PYTHONPATH=.` so cross-folder imports
 resolve:
 
 ```
+# macOS
 PYTHONPATH=. .venv/bin/python projects/<name>/<version>/assembly.py
+```
+```powershell
+# Windows (PowerShell)
+$env:PYTHONPATH = "."; .venv\Scripts\python projects/<name>/<version>/assembly.py
 ```
 
 ## 5. Preview before exporting
@@ -74,7 +79,12 @@ preview and confirm the shape with the user before treating the design as
 final:
 
 ```
+# macOS
 f3d --filename=false --output=projects/<name>/<version>/exports/preview.png --resolution=1000,800 projects/<name>/<version>/exports/part.stl
+```
+```powershell
+# Windows (PowerShell) - F3D isn't on PATH; f3d-console.exe prints output/errors, f3d.exe doesn't
+& "C:\Program Files\F3D\bin\f3d-console.exe" --filename=false --output=projects/<name>/<version>/exports/preview.png --resolution=1000,800 projects/<name>/<version>/exports/part.stl
 ```
 
 Read the resulting PNG to check it. Describe what changed since the last
